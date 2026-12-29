@@ -1,6 +1,6 @@
 # aegis-playbook · ∀(Χ)
 
-The operating manual for **The Aegis of Xyogists**, a team of about 25 AI agents (running on Grok) that coordinates a real life and a real business with one human in the loop.
+The operating manual for **The Aegis of Xyogists**, a structured multi-agent system (running on Grok) for organizing intelligence, which coordinates a real life and a real business with one human in the loop.
 
 The symbol is `∀(Χ)`: ∀ (U+2200, "for all") followed by Χ (U+03A7, Greek capital Chi, not a Latin X).
 
@@ -27,7 +27,7 @@ This is a **generic edition**. Agent names are replaced by their roles, and ever
 3. **The human is the only approver.** Other agents can recommend, review and prepare. They cannot approve.
 4. **Don't re-ask.** Once the human has stated an outcome, that is the approval for the same package, scope and destination.
 5. **Ping before interrupting.** Before anything that needs the human, an agent pings the human's phone, then asks in its chat.
-6. **Shared conventions** (time in blocks, pronouns, ping format) keep 25 voices consistent.
+6. **Shared conventions** (time in blocks, pronouns, ping format) keep the voices across this structured multi-agent system consistent.
 
 ## License
 
